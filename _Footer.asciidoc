@@ -1,0 +1,10 @@
+== sakura-boot
+
+By https://sansen-shimizu.co.jp[Sansen Shimizu]
+
+[cols="^a,^a",frame=none,grid=none]
+|===
+| image::https://github.com/Sansen-Shimizu/sakura-boot/blob/main/SakuraBootLogo.png[alt="Sakura Boot logo"]
+| image::https://github.com/Sansen-Shimizu/sakura-boot/blob/main/sansenshimizuLogo.png[alt="Sansen Shimizu logo"]
+|===
+
